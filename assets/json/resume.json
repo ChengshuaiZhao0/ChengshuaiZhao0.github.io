@@ -88,11 +88,11 @@
       "endDate": "",
       "summary": "Advised by Prof. Huan Liu.",
       "highlights": [
-        "LLM post-training & reasoning: reasoning distillation via explanatory data synthesis and RL with structured rewards; an RL-optimized knowledge-graph retriever for reasoning-augmented generation; a controlled synthetic environment for pre-training LLMs from scratch and probing CoT reasoning.",
-        "LLM/MLLM security, privacy & safety: bilevel-optimized knowledge-poisoning attacks on RAG systems and covert malicious-agent injection into MLLM societies; adversarial data synthesis that protects data from unauthorized fine-tuning of LLMs and VLMs; RL-driven defenses that shield proprietary LLMs from unauthorized API-based knowledge distillation.",
-        "RAG & LLM agent applications: knowledge-graph-grounded response verification in RAG for domain-specific question answering; a multi-agent RL framework in Graph-RAG for multi-hop reasoning; LLM multi-agent frameworks with human-in-the-loop collaboration for large-scale content analysis.",
+        "LLM post-training & reasoning: reasoning distillation via explanatory data synthesis and GRPO with structured rewards; an RL-optimized knowledge graph retriever for reasoning-augmented generation; a controlled and synthetic environment for pre-training LLMs from scratch and probing reasoning.",
+        "LLM/MLLM system safety & security: bilevel-optimized knowledge-poisoning attacks on RAG systems and covert malicious-agent injection into MLLM societies; adversarial data synthesis that protects data from unauthorized fine-tuning of LLMs and VLMs; RL-driven plug-and-play defenses that shield proprietary LLMs from unauthorized API-based knowledge distillation.",
+        "RAG & LLM agent applications: knowledge-graph-grounded response verification in RAG for domain-specific question answering; a multi-agent framework in Graph-RAG for multi-hop reasoning; LLM multi-agent frameworks with human-in-the-loop collaboration for large-scale content analysis; world-model-guided self-improving LLM agents with selective knowledge evolution.",
         "LLM evaluation: LLM-as-a-judge and the detectability of LLM-generated judgments; detection and evaluation of LLM-generated content; evaluation of CoT reasoning under distribution shift.",
-        "Causality, interpretability, efficiency & recommendation: causality-guided representation learning for robust generalization across domains, styles, and modalities; concept bottleneck models for interpretable open-ended grading; low-rank node-level graph diffusion for few-shot node classification; diffusion language models for bundle recommendation."
+        "Causality, interpretability, efficiency & recommender systems: causality-guided representation learning for robust generalization across domains, styles, and modalities; concept bottleneck models for language models and open-ended response evaluation; low-rank node-level graph diffusion for few-shot node classification; diffusion language models for diverse and efficient bundle recommendation."
       ]
     },
     {
@@ -121,6 +121,27 @@
     }
   ],
   "awards": [
+    {
+      "title": "Outstanding Research Award",
+      "date": "2026-11",
+      "awarder": "Arizona State University",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "title": "Outstanding Mentor Award",
+      "date": "2026-11",
+      "awarder": "Arizona State University",
+      "url": "",
+      "summary": ""
+    },
+    {
+      "title": "Best Applied Data Science Paper Award",
+      "date": "2026-10",
+      "awarder": "SIAM International Conference on Data Mining (SDM 2026)",
+      "url": "",
+      "summary": ""
+    },
     {
       "title": "GPSA JumpStart Research Grant",
       "date": "2026-10",
@@ -272,7 +293,7 @@
       "name": "Tools",
       "level": "",
       "icon": "fa-solid fa-tools",
-      "keywords": ["Git", "Docker", "Conda", "Overleaf"]
+      "keywords": ["Git", "Docker", "Conda", "Overleaf", "Claude Code"]
     },
     {
       "name": "Operating Systems",
