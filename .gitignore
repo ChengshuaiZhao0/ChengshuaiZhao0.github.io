@@ -11,3 +11,6 @@ assets/libs/
 node_modules/
 vendor
 .idea
+
+# local link to the CV source repo (D:\paper\Resume-CV); never commit it
+/Resume-CV

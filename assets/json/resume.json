@@ -164,16 +164,16 @@
       "summary": ""
     },
     {
-      "title": "SCAI Conference Award",
+      "title": "SCAI Conference Travel Award",
       "date": "2026-05",
       "awarder": "School of Computing and Augmented Intelligence, Arizona State University",
       "url": "",
       "summary": ""
     },
     {
-      "title": "Best Paper Award",
+      "title": "Best Demo Paper Award",
       "date": "2025-11",
-      "awarder": "ACM CIKM 2025, Demo Papers Track",
+      "awarder": "ACM CIKM 2025",
       "url": "https://arxiv.org/abs/2504.00389",
       "summary": "CyberBOT: Ontology-Grounded Retrieval Augmented Generation for Reliable Cybersecurity Education"
     },
@@ -263,25 +263,31 @@
       "keywords": [
         "LLM Post-Training (SFT, RL, Knowledge Distillation)",
         "LLM Reasoning",
-        "LLM/MLLM System Security, Privacy & Safety",
-        "LLM Agents & Retrieval-Augmented Generation",
+        "Security, Privacy & Safety of LLM and Multimodal LLM Systems",
+        "LLM Agents",
+        "Retrieval-Augmented Generation (RAG)",
         "LLM Evaluation",
         "Explainable AI & Model Interpretability",
-        "Graph Representation Learning (Link Prediction, Node Classification, Graph Generation)",
-        "Causal Representation Learning"
+        "World Models",
+        "Diffusion Models",
+        "Graph Mining (Link Prediction, Node Classification, Graph Generation)",
+        "Causal Representation Learning",
+        "Time-Series Analysis",
+        "Recommender Systems",
+        "AI for Science (Biomedical, Healthcare, Social Science, Education)"
       ]
     },
     {
       "name": "Programming Languages",
       "level": "",
       "icon": "fa-solid fa-code",
-      "keywords": ["C", "C++", "Java", "Python", "R", "Go", "Scala", "SQL", "Verilog HDL"]
+      "keywords": ["C", "C++", "Java", "Python", "R", "Go", "Scala", "SQL", "Verilog"]
     },
     {
       "name": "Frameworks",
       "level": "",
       "icon": "fa-solid fa-cogs",
-      "keywords": ["PyTorch", "HF Transformers", "DeepSpeed", "vLLM", "TensorFlow", "Scikit-learn", "Hadoop", "Spark"]
+      "keywords": ["PyTorch", "Hugging Face Transformers", "DeepSpeed", "vLLM", "TensorFlow", "scikit-learn", "Hadoop", "Spark"]
     },
     {
       "name": "Databases",
@@ -299,7 +305,7 @@
       "name": "Operating Systems",
       "level": "",
       "icon": "fa-solid fa-desktop",
-      "keywords": ["Ubuntu", "CentOS", "macOS", "MS Windows"]
+      "keywords": ["Ubuntu", "CentOS", "macOS", "Windows"]
     }
   ],
   "interests": [
